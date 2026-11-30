@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Services — ARC Translations</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Pinyon+Script&amp;family=Jost:wght@400;500&amp;display=swap" rel="stylesheet">
 <style>
@@ -14,6 +17,7 @@ a{color:#3E535A}a:hover{color:#2A3A40}
 .card:hover{transform:translateY(-3px)}
 input:focus,textarea:focus{outline:2px solid #5FA3A8;outline-offset:1px;border-color:#5FA3A8}
 ::placeholder{color:#7D8C90}
+button:disabled{opacity:.6;cursor:not-allowed}
 .bubble{animation:arcpop .35s ease-out}.bubble::before{content:"";position:absolute;top:-9px;left:50%;margin-left:-9px;border:9px solid transparent;border-top:0;border-bottom-color:#3E535A}@keyframes arcpop{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:none}}
 @media (max-width:700px){section{padding-left:20px !important;padding-right:20px !important;padding-top:64px !important;padding-bottom:64px !important}header{justify-content:center !important;text-align:center}.pill{letter-spacing:.16em !important}footer{justify-content:center !important;text-align:center}footer>div{align-items:center}}
 @media (max-width:420px){nav a{font-size:12px}h2{font-size:28px !important}}
@@ -135,26 +139,27 @@ input:focus,textarea:focus{outline:2px solid #5FA3A8;outline-offset:1px;border-c
 <span style="font-family: 'Pinyon Script', cursive; font-size: 40px; color: #4E8C91">Let’s talk</span>
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: clamp(36px, 4.4vw, 52px); line-height: 1.1">Tell me what you need translated</h2>
 <p style="margin: 0; max-width: 560px; font-size: 17px; line-height: 1.65; color: #4A5F66">Fill in the form with a short description and I’ll get back to you with a quote and a delivery date.</p>
-<form id="formulario" action="https://formsubmit.co/arc.traductora@gmail.com" method="POST" style="box-sizing: border-box; width: 100%; max-width: 680px; margin-top: 12px; display: flex; flex-direction: column; gap: 20px; text-align: left; background: #EDEEDD; border: 1px solid #D3D7C4; border-radius: 28px; padding: clamp(24px, 4vw, 40px)">
+<form id="formulario" action="https://formsubmit.co/e37c5636039a883f3e62fae1a047e1e4" method="POST" style="box-sizing: border-box; width: 100%; max-width: 680px; margin-top: 12px; display: flex; flex-direction: column; gap: 20px; text-align: left; background: #EDEEDD; border: 1px solid #D3D7C4; border-radius: 28px; padding: clamp(24px, 4vw, 40px)">
 <input type="hidden" name="_template" value="table">
+<input type="text" name="_honey" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0">
 <input type="hidden" name="idioma" value="English">
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 20px">
 <div style="display: flex; flex-direction: column; gap: 8px; min-width: 0">
 <label for="f-nombre" style="font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #3E535A">Name</label>
-<input id="f-nombre" name="nombre" type="text" required="required" autocomplete="name" placeholder="Your full name" style="box-sizing: border-box; width: 100%; font-family: inherit; font-size: 16px; color: #3E535A; background: #F6F6E8; border: 1.5px solid #B7BFB0; border-radius: 16px; padding: 14px 18px">
+<input id="f-nombre" name="nombre" type="text" required="required" maxlength="100" autocomplete="name" placeholder="Your full name" style="box-sizing: border-box; width: 100%; font-family: inherit; font-size: 16px; color: #3E535A; background: #F6F6E8; border: 1.5px solid #B7BFB0; border-radius: 16px; padding: 14px 18px">
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; min-width: 0">
 <label for="f-email" style="font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #3E535A">Email</label>
-<input id="f-email" name="email" type="email" required="required" autocomplete="email" placeholder="you@email.com" style="box-sizing: border-box; width: 100%; font-family: inherit; font-size: 16px; color: #3E535A; background: #F6F6E8; border: 1.5px solid #B7BFB0; border-radius: 16px; padding: 14px 18px">
+<input id="f-email" name="email" type="email" required="required" maxlength="254" autocomplete="email" placeholder="you@email.com" style="box-sizing: border-box; width: 100%; font-family: inherit; font-size: 16px; color: #3E535A; background: #F6F6E8; border: 1.5px solid #B7BFB0; border-radius: 16px; padding: 14px 18px">
 </div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; min-width: 0">
 <label for="f-asunto" style="font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #3E535A">Subject</label>
-<input id="f-asunto" name="_subject" type="text" required="required" placeholder="E.g. certified translation of a diploma" style="box-sizing: border-box; width: 100%; font-family: inherit; font-size: 16px; color: #3E535A; background: #F6F6E8; border: 1.5px solid #B7BFB0; border-radius: 16px; padding: 14px 18px">
+<input id="f-asunto" name="_subject" type="text" required="required" maxlength="150" placeholder="E.g. certified translation of a diploma" style="box-sizing: border-box; width: 100%; font-family: inherit; font-size: 16px; color: #3E535A; background: #F6F6E8; border: 1.5px solid #B7BFB0; border-radius: 16px; padding: 14px 18px">
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; min-width: 0">
 <label for="f-consulta" style="font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #3E535A">Your request</label>
-<textarea id="f-consulta" name="consulta" rows="6" required="required" placeholder="Tell me what kind of document it is, the language pair, the approximate number of pages and when you need it." style="box-sizing: border-box; width: 100%; font-family: inherit; font-size: 16px; color: #3E535A; background: #F6F6E8; border: 1.5px solid #B7BFB0; border-radius: 16px; padding: 14px 18px; resize: vertical; line-height: 1.5"></textarea>
+<textarea id="f-consulta" name="consulta" rows="6" required="required" minlength="10" maxlength="5000" placeholder="Tell me what kind of document it is, the language pair, the approximate number of pages and when you need it." style="box-sizing: border-box; width: 100%; font-family: inherit; font-size: 16px; color: #3E535A; background: #F6F6E8; border: 1.5px solid #B7BFB0; border-radius: 16px; padding: 14px 18px; resize: vertical; line-height: 1.5"></textarea>
 </div>
 <button type="submit" data-sending="Sending…" class="pill" style="align-self: center; margin-top: 4px; padding: 20px clamp(28px, 6vw, 56px); border: none; border-radius: 999px; background: #3E535A; color: #F6F6E8; font-family: inherit; font-size: 15px; letter-spacing: 0.28em; text-transform: uppercase; cursor: pointer; transition: background .2s">Send request</button>
 </form>
@@ -191,7 +196,13 @@ input:focus,textarea:focus{outline:2px solid #5FA3A8;outline-offset:1px;border-c
   var label = btn.textContent;
   form.addEventListener('submit', function (e) {
     e.preventDefault();
+    if (btn.disabled) { return; }
     bubble.hidden = true;
+    /* Trampa para robots: si el campo oculto tiene algo, no se envía nada */
+    if (form.elements['_honey'].value) { form.reset(); bubble.hidden = false; return; }
+    /* Quita espacios sobrantes antes de validar y enviar */
+    ['nombre', 'email', '_subject', 'consulta'].forEach(function (n) { form.elements[n].value = form.elements[n].value.trim(); });
+    if (!form.checkValidity()) { form.reportValidity(); return; }
     btn.disabled = true;
     btn.textContent = btn.getAttribute('data-sending');
     var data = {};
@@ -208,8 +219,9 @@ input:focus,textarea:focus{outline:2px solid #5FA3A8;outline-offset:1px;border-c
       })
       .then(function () {
         form.reset();
-        btn.disabled = false;
         btn.textContent = label;
+        /* Pausa de 60 segundos antes de permitir otro envío desde el mismo navegador */
+        setTimeout(function () { btn.disabled = false; }, 60000);
         bubble.hidden = false;
         bubble.scrollIntoView({ behavior: 'smooth', block: 'center' });
       })
